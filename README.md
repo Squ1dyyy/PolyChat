@@ -82,10 +82,10 @@ EMBEDDING_DIM=1024
 ```bash
 cd backend
 alembic upgrade head
-uvicorn main:app --reload
+uvicorn main:app --reload --port 8765
 ```
 
-API доступен на `http://localhost:8000`. Документация — `http://localhost:8000/docs`.
+API доступен на `http://localhost:8765`. Документация — `http://localhost:8765/docs`.
 
 ---
 
